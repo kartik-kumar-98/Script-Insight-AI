@@ -49,7 +49,7 @@ The prompts are designed using the **CO-STAR** framework and specific senior-lev
 
 1.  **Clone the Repo**:
     ```bash
-    git clone <repo-url>
+    git clone https://github.com/kartik-kumar-98/Script-Insight-AI
     cd bullet-ai-assignment
     ```
 
